@@ -1,0 +1,18 @@
+.bg-gradient-warning-to-lightyellow {
+    background-image: linear-gradient(to bottom right, #ffc107, #ffffcc);
+}
+
+.whatsapp-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+  }
+  
+  .whatsapp-button img {
+    width: 60px; /* Tamanho do ícone do WhatsApp */
+    border-radius: 50%;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.3);
+  }
+
+@import "../../node_modules/bootstrap/scss/bootstrap.scss";
+@import "../../node_modules/bootstrap/scss/_variables";

@@ -333,6 +333,7 @@ a{color:inherit; text-decoration:none}
 
 .btn--primary:hover{filter: brightness(1.03)}
 .btn--ghost:hover{background: rgba(15,23,42,.03)}
+.btn--sm{padding: 7px 10px; border-radius: 12px; font-size: 12px}
 .btn--lg{padding: 13px 18px; border-radius: 16px}
 
 /* ========== FOOTER ========== */
@@ -752,12 +753,12 @@ a{color:inherit; text-decoration:none}
   color: rgba(15,23,42,.72);
   line-height: 1.55;
 }
-.mini-card__link{
+.mini-card__link:not(.btn){
   position:relative;
   font-weight: 1000;
   color: var(--c2);
 }
-.mini-card__link:hover{filter: brightness(0.92)}
+.mini-card__link:not(.btn):hover{filter: brightness(0.92)}
 
 .season-head{
   display:flex;

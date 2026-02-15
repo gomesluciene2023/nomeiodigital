@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="pt-br" data-wa-phone="5521974206822">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfólio — Trabalhos Reais | Nomeio Digital</title>
+  <meta name="description" content="Trabalhos reais da Nomeio Digital: personalizados, empresas, escolar e sazonais. Clique e veja exemplos." />
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- HEADER (igual às outras páginas) -->
+  <header class="header">
+    <div class="container header__logo">
+      <a href="index.html" class="brand" aria-label="Nomeio Digital">
+        <img class="brand__img" src="assets/logo-placeholder.png" alt="Nomeio Digital">
+      </a>
+    </div>
+
+    <nav class="nav">
+      <div class="container nav__inner">
+        <button class="nav__toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+          ☰ Menu
+        </button>
+
+        <ul class="nav__list" id="menu">
+          <li><a class="nav__link" href="index.html">Home</a></li>
+          <li><a class="nav__link" href="para-empresas.html">Para Empresas</a></li>
+          <li><a class="nav__link" href="personalizados.html">Personalizados</a></li>
+
+          <li class="nav__item nav__item--dropdown">
+            <a class="nav__link nav__link--hasdrop" href="sazonal.html" aria-haspopup="true" aria-expanded="false">
+              Sazonais <span class="nav__caret" aria-hidden="true">▾</span>
+            </a>
+            <ul class="nav__dropdown" aria-label="Submenu Sazonais">
+              <li><a class="nav__ddlink" href="escolar.html">Escolar</a></li>
+              <li><a class="nav__ddlink" href="dia-dos-namorados.html">Dia dos Namorados</a></li>
+              <li><a class="nav__ddlink" href="dia-das-maes.html">Dia das Mães</a></li>
+              <li><a class="nav__ddlink" href="dia-dos-pais.html">Dia dos Pais</a></li>
+              <li><a class="nav__ddlink" href="pascoa.html">Páscoa</a></li>
+              <li><a class="nav__ddlink" href="natal.html">Natal</a></li>
+            </ul>
+          </li>
+
+          <li><a class="nav__link" href="portfolio.html">Portfólio</a></li>
+          <li><a class="nav__link" href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO / HEADER DA PÁGINA -->
+  <section class="section portfolio-hero">
+    <div class="container">
+      <h1 class="portfolio-title">Trabalhos Reais</h1>
+      <p class="portfolio-subtitle">
+        Exemplos reais do que a Nomeio Digital produz. Clique para ampliar, navegar e pedir orçamento pelo WhatsApp.
+      </p>
+
+      <!-- FILTROS + BUSCA (busca ao lado de Sazonais) -->
+      <div class="portfolio-bar">
+        <button class="pf-filter is-active" type="button" data-filter="all">Todos</button>
+        <button class="pf-filter" type="button" data-filter="personalizados">Personalizados</button>
+        <button class="pf-filter" type="button" data-filter="empresas">Empresas</button>
+        <button class="pf-filter" type="button" data-filter="escolar">Escolar</button>
+
+        <div class="portfolio-bar__right">
+          <button class="pf-filter" type="button" data-filter="sazonais">Sazonais</button>
+          <input id="pfSearch" class="pf-search" type="search" placeholder="Buscar (ex: caneca, etiqueta, cartão)" aria-label="Buscar no portfólio">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GRID -->
+  <main class="section">
+    <div class="container">
+
+      <section class="pf-grid" id="pfGrid" aria-label="Galeria de trabalhos reais">
+
+        <!-- ITEM (exemplo) - duplique e troque imagem/título/categoria -->
+        <article class="pf-item" data-cat="empresas" data-title="Cartão de Visita - Couchê 300g" data-tags="cartão visita couchê verniz empresa">
+          <button class="pf-card" type="button">
+            <img src="assets/portfolio/pf-01.jpg" alt="Cartão de Visita - Couchê 300g" loading="lazy">
+            <span class="pf-card__overlay">
+              <span class="pf-card__name">Cartão de Visita</span>
+              <span class="pf-card__meta">Empresas</span>
+            </span>
+          </button>
+        </article>
+
+        <article class="pf-item" data-cat="escolar" data-title="Etiquetas Escolares - Nome + Tema" data-tags="etiqueta escolar adesiva nome tema">
+          <button class="pf-card" type="button">
+            <img src="assets/portfolio/pf-02.jpg" alt="Etiquetas Escolares - Nome + Tema" loading="lazy">
+            <span class="pf-card__overlay">
+              <span class="pf-card__name">Etiquetas Escolares</span>
+              <span class="pf-card__meta">Escolar</span>
+            </span>
+          </button>
+        </article>
+
+        <article class="pf-item" data-cat="personalizados" data-title="Caneca Personalizada - Foto + Frase" data-tags="caneca personalizado foto frase presente">
+          <button class="pf-card" type="button">
+            <img src="assets/portfolio/pf-03.jpg" alt="Caneca Personalizada - Foto + Frase" loading="lazy">
+            <span class="pf-card__overlay">
+              <span class="pf-card__name">Caneca Personalizada</span>
+              <span class="pf-card__meta">Personalizados</span>
+            </span>
+          </button>
+        </article>
+
+        <article class="pf-item" data-cat="sazonais" data-title="Tags de Natal - Acabamento premium" data-tags="tag natal embalagem presente sazonal">
+          <button class="pf-card" type="button">
+            <img src="assets/portfolio/pf-04.jpg" alt="Tags de Natal - Acabamento premium" loading="lazy">
+            <span class="pf-card__overlay">
+              <span class="pf-card__name">Tags de Natal</span>
+              <span class="pf-card__meta">Sazonais</span>
+            </span>
+          </button>
+        </article>
+
+        <!-- ===== EMPRESAS ===== -->
+
+<article class="pf-item" data-cat="empresas"
+data-title="Cartão de Visita - Couchê 300g Fosco"
+data-tags="cartão visita couchê fosco verniz gráfica empresa">
+  <button class="pf-card" type="button">
+    <img src="assets/portfolio/emp-01.jpg" alt="Cartão de Visita - Couchê 300g Fosco" loading="lazy">
+    <span class="pf-card__overlay">
+      <span class="pf-card__name">Cartão de Visita</span>
+      <span class="pf-card__meta">Empresas</span>
+    </span>
+  </button>
+</article>
+
+<article class="pf-item" data-cat="empresas"
+data-title="Etiquetas Adesivas Personalizadas - Marca Própria"
+data-tags="etiqueta adesiva marca produto embalagem empresa">
+  <button class="pf-card" type="button">
+    <img src="assets/portfolio/emp-02.jpg" alt="Etiquetas Adesivas Personalizadas" loading="lazy">
+    <span class="pf-card__overlay">
+      <span class="pf-card__name">Etiquetas Adesivas</span>
+      <span class="pf-card__meta">Empresas</span>
+    </span>
+  </button>
+</article>
+
+<article class="pf-item" data-cat="empresas"
+data-title="Cardápio Laminado - Restaurante"
+data-tags="cardápio restaurante laminado impressão empresa">
+  <button class="pf-card" type="button">
+    <img src="assets/portfolio/emp-03.jpg" alt="Cardápio Laminado Restaurante" loading="lazy">
+    <span class="pf-card__overlay">
+      <span class="pf-card__name">Cardápio Laminado</span>
+      <span class="pf-card__meta">Empresas</span>
+    </span>
+  </button>
+</article>
+
+
+<!-- ===== PERSONALIZADOS ===== -->
+
+<article class="pf-item" data-cat="personalizados"
+data-title="Caneca Personalizada - Foto + Frase"
+data-tags="caneca personalizada foto frase presente casal">
+  <button class="pf-card" type="button">
+    <img src="assets/portfolio/per-01.jpg" alt="Caneca Personalizada Foto + Frase" loading="lazy">
+    <span class="pf-card__overlay">
+      <span class="pf-card__name">Caneca Personalizada</span>
+      <span class="pf-card__meta">Personalizados</span>
+    </span>
+  </button>
+</article>
+
+<article class="pf-item" data-cat="personalizados"
+data-title="Azulejo Decorativo - Presente Especial"
+data-tags="azulejo personalizado decorativo foto presente">
+  <button class="pf-card" type="button">
+    <img src="assets/portfolio/per-02.jpg" alt="Azulejo Decorativo Personalizado" loading="lazy">
+    <span class="pf-card__overlay">
+      <span class="pf-card__name">Azulejo Decorativo</span>
+      <span class="pf-card__meta">Personalizados</span>
+    </span>
+  </button>
+</article>
+
+<article class="pf-item" data-cat="personalizados"
+data-title="Camisa Personalizada - Estampa Exclusiva"
+data-tags="camisa personalizada estampa exclusiva presente">
+  <button class="pf-card" type="button">
+    <img src="assets/portfolio/per-03.jpg" alt="Camisa Personalizada Estampa Exclusiva" loading="lazy">
+    <span class="pf-card__overlay">
+      <span class="pf-card__name">Camisa Personalizada</span>
+      <span class="pf-card__meta">Personalizados</span>
+    </span>
+  </button>
+</article>
+
+
+<!-- ===== ESCOLAR ===== -->
+
+<article class="pf-item" data-cat="escolar"
+data-title="Kit Etiquetas Escolares - Nome + Tema"
+data-tags="etiqueta escolar nome tema personalizado volta às aulas">
+  <button class="pf-card" type="button">
+    <img src="assets/portfolio/esc-01.jpg" alt="Kit Etiquetas Escolares Personalizadas" loading="lazy">
+    <span class="pf-card__overlay">
+      <span class="pf-card__name">Etiquetas Escolares</span>
+      <span class="pf-card__meta">Escolar</span>
+    </span>
+  </button>
+</article>
+
+<article class="pf-item" data-cat="escolar"
+data-title="Agenda Escolar Personalizada - Capa Dura"
+data-tags="agenda escolar personalizada capa dura nome tema">
+  <button class="pf-card" type="button">
+    <img src="assets/portfolio/esc-02.jpg" alt="Agenda Escolar Personalizada" loading="lazy">
+    <span class="pf-card__overlay">
+      <span class="pf-card__name">Agenda Escolar</span>
+      <span class="pf-card__meta">Escolar</span>
+    </span>
+  </button>
+</article>
+
+<article class="pf-item" data-cat="escolar"
+data-title="Envelopamento de Caderno - Tema Infantil"
+data-tags="envelopamento caderno personalizado escolar infantil">
+  <button class="pf-card" type="button">
+    <img src="assets/portfolio/esc-03.jpg" alt="Envelopamento de Caderno Escolar" loading="lazy">
+    <span class="pf-card__overlay">
+      <span class="pf-card__name">Envelopamento de Caderno</span>
+      <span class="pf-card__meta">Escolar</span>
+    </span>
+  </button>
+</article>
+
+
+<!-- ===== SAZONAIS ===== -->
+
+<article class="pf-item" data-cat="sazonais"
+data-title="Tags de Natal - Embalagem Premium"
+data-tags="tag natal embalagem presente sazonal personalizada">
+  <button class="pf-card" type="button">
+    <img src="assets/portfolio/saz-01.jpg" alt="Tags de Natal Personalizadas" loading="lazy">
+    <span class="pf-card__overlay">
+      <span class="pf-card__name">Tags de Natal</span>
+      <span class="pf-card__meta">Sazonais</span>
+    </span>
+  </button>
+</article>
+
+<article class="pf-item" data-cat="sazonais"
+data-title="Kit Dia das Mães - Caneca + Cartão"
+data-tags="kit dia das mães presente personalizado sazonal">
+  <button class="pf-card" type="button">
+    <img src="assets/portfolio/saz-02.jpg" alt="Kit Dia das Mães Personalizado" loading="lazy">
+    <span class="pf-card__overlay">
+      <span class="pf-card__name">Kit Dia das Mães</span>
+      <span class="pf-card__meta">Sazonais</span>
+    </span>
+  </button>
+</article>
+
+<article class="pf-item" data-cat="sazonais"
+data-title="Adesivos de Páscoa - Embalagem"
+data-tags="adesivo páscoa embalagem rótulo sazonal">
+  <button class="pf-card" type="button">
+    <img src="assets/portfolio/saz-03.jpg" alt="Adesivos de Páscoa Personalizados" loading="lazy">
+    <span class="pf-card__overlay">
+      <span class="pf-card__name">Adesivos de Páscoa</span>
+      <span class="pf-card__meta">Sazonais</span>
+    </span>
+  </button>
+</article>
+
+
+        <!-- Coloque quantos itens quiser -->
+        <!-- DICA: mantenha nomes curtos. O detalhe você coloca no data-title e data-tags -->
+
+      </section>
+
+      <div class="pf-bottom">
+        <div class="pf-bottom__box">
+          <h3>Quer fazer igual?</h3>
+          <p>Clique em qualquer exemplo e use o botão “Orçar este modelo”.</p>
+          <a class="btn btn--primary btn--lg"
+             data-wa="Olá! Vim pelo Portfólio (Trabalhos Reais) e quero orçamento. Produto: __ | Quantidade: __ | Prazo: __">
+            Falar no WhatsApp
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- LIGHTBOX / MODAL -->
+  <div class="pf-lightbox" id="pfLightbox" aria-hidden="true">
+    <div class="pf-lightbox__backdrop" data-close="1"></div>
+
+    <div class="pf-lightbox__panel" role="dialog" aria-modal="true" aria-label="Visualização do portfólio">
+      <button class="pf-lb__close" type="button" aria-label="Fechar" data-close="1">✕</button>
+
+      <button class="pf-lb__nav pf-lb__prev" type="button" aria-label="Anterior">‹</button>
+      <button class="pf-lb__nav pf-lb__next" type="button" aria-label="Próximo">›</button>
+
+      <div class="pf-lb__media">
+        <img id="pfLbImg" src="" alt="">
+      </div>
+
+      <div class="pf-lb__info">
+        <div class="pf-lb__txt">
+          <h3 id="pfLbTitle">Título</h3>
+          <p class="pf-lb__meta"><span id="pfLbCat">Categoria</span></p>
+        </div>
+
+        <div class="pf-lb__actions">
+          <a class="btn btn--primary btn--lg" id="pfLbWhats"
+             data-wa="Olá! Vim pelo Portfólio e quero orçamento deste modelo: __. Quantidade: __ | Prazo: __">
+            Orçar este modelo
+          </a>
+          <button class="btn btn--ghost" type="button" data-close="1">Fechar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__bottomInner">
+      <small>© <span id="year"></span> Nomeio Digital. Todos os direitos reservados.</small>
+    </div>
+  </footer>
+
+  <a class="whats-fab"
+     data-wa="Olá! Vim pelo Portfólio (Trabalhos Reais) e quero atendimento. Produto: __ | Quantidade: __ | Prazo: __">
+    WhatsApp
+  </a>
+
+  <script src="scripts/script.js"></script>
+</body>
+</html>
